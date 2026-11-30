@@ -1,41 +1,41 @@
 {
-  "as_of": "2026-11-01",
-  "period": "2021-11-01 ~ 2026-11-01",
+  "as_of": "2026-12-01",
+  "period": "2021-12-01 ~ 2026-12-01",
   "top_n": 15,
   "benchmark": {
     "name": "0050",
-    "total_return": 249.58,
+    "total_return": 206.13,
     "max_drawdown": -29.19
   },
   "strategies": {
     "momentum": {
       "label": "動能(無L3)",
-      "total_return": 389.66,
-      "cagr": 38.14,
+      "total_return": 379.26,
+      "cagr": 37.54,
       "max_drawdown": -31.0,
-      "sharpe": 1.05,
-      "win_rate_vs_bench": 55.9,
-      "bench_total_return": 249.58,
+      "sharpe": 1.04,
+      "win_rate_vs_bench": 57.6,
+      "bench_total_return": 206.13,
       "months": 59
     },
     "momentum_l3": {
       "label": "動能(含L3)",
-      "total_return": 236.01,
-      "cagr": 27.95,
+      "total_return": 235.23,
+      "cagr": 27.89,
       "max_drawdown": -43.76,
       "sharpe": 0.86,
-      "win_rate_vs_bench": 45.8,
-      "bench_total_return": 249.58,
+      "win_rate_vs_bench": 47.5,
+      "bench_total_return": 206.13,
       "months": 59
     },
     "value_growth": {
       "label": "價值成長",
-      "total_return": 106.08,
-      "cagr": 15.84,
+      "total_return": 64.42,
+      "cagr": 10.64,
       "max_drawdown": -50.19,
-      "sharpe": 0.64,
-      "win_rate_vs_bench": 37.3,
-      "bench_total_return": 249.58,
+      "sharpe": 0.48,
+      "win_rate_vs_bench": 35.6,
+      "bench_total_return": 206.13,
       "months": 59
     }
   }
